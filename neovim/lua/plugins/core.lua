@@ -4,5 +4,6 @@ return {
   { "theprimeagen/harpoon" },
   { "mbbill/undotree" },
   { "mbbill/undotree" },
+  { "mbbill/undotree" },
   { "maxmx03/dracula.nvim" },
 }
