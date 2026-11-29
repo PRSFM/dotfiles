@@ -1,4 +1,5 @@
 " Space as leader
+" New edit
 let mapleader=" "
 
 " replace currently selected text with default register without yanking it
